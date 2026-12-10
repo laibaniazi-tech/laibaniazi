@@ -1,0 +1,6 @@
+{
+  "name": "Maison Aurélia — High Jewellery & Fine Timepieces",
+  "description": "Maison Aurélia is a luxury fine jewellery and Swiss timepiece online maison featuring 18k gold, GIA diamonds, bridal collections, concierge shopping, and atelier management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
